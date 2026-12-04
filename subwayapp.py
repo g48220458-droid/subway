@@ -8,7 +8,7 @@ import streamlit as st
 
 인증키 = st.secrets["seoulkey"]
 
-plt.rcParams["font.family"] = "Malgun Gothic"
+plt.rcParams["font.family"] = "NanumGothic"
 plt.rcParams["axes.unicode_minus"] = False
 
 st.set_page_config(page_title="서울 지하철 승하차 인원 분석", layout="wide")
